@@ -1,0 +1,284 @@
+{
+  "code_sha256": "74a10c6191c7ef4a80b8be7488995d64a84b33fc386b86469b1b5057398c4b2c",
+  "data_sha256": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+  "instruction": "Classify only the stated availability of {name}. Return one label.\nExamples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none.\n\"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful.\n\"X ist wieder im Training\" -> return.\n\"X wird von Beginn an spielen\" -> start_promise.\nApply negation carefully. Classify the named player only.\nA confirmed absence for several weeks is out even when the diagnosis or exact\nduration is uncertain. Uncertain injury duration does not make the absence doubtful.\nPassage: {text}\nLabel:",
+  "max_tokens": 20,
+  "temperature": 0,
+  "context_before": 0,
+  "context_after": 300,
+  "stop_at_next_player": true,
+  "model_sha256": "f212cf6fb9923281a09c135e05d43a052ee5ef7121f5b1dc0b0fb2de80f97cfd",
+  "tokenizer_sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+  "tasks": [
+    {
+      "key": "16/3839276",
+      "player_id": "100986",
+      "name": "Thomas Meunier",
+      "mention_start": 290,
+      "begin": 290,
+      "end": 501,
+      "text": "Thomas Meunier, der sich im Trainingslager verletzt hat. der wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können. Dann gibt es ein paar Jungs, die ein bisschen angeschlagen sind, z.B. ein ein "
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "191422",
+      "name": "Mahmoud Dahoud",
+      "mention_start": 773,
+      "begin": 773,
+      "end": 1079,
+      "text": "Dahoud geht nach ihren langen Ausfallzeiten, wie weit das dann schon reicht für den für den Spieltagskader, aber ansonsten sind alle Jungs fit, hungrig und voller Lust auf das Spiel am Sonntag. Ja, erstmal freuen wir uns sehr, dass sich Julian für unseren Weg entschieden hat. Wir wir beobachten ihn schon "
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "35207",
+      "name": "Marco Reus",
+      "mention_start": 596,
+      "begin": 596,
+      "end": 750,
+      "text": "Marco Reus die ganze Woche krank gewesen, hat jetzt fast eine Woche nicht mehr mit uns trainiert und wir müssen noch ein bisschen abwarten, wie es wie es "
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "50512",
+      "name": "Anthony Modeste",
+      "mention_start": 750,
+      "begin": 750,
+      "end": 773,
+      "text": "Anthony Modeste und Mo "
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "119296",
+      "name": "Emre Can",
+      "mention_start": 501,
+      "begin": 501,
+      "end": 596,
+      "text": "Emre Can, der konnte jetzt die letzten die letzte Einheit nicht komplett mitmachen. Leider ist "
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "467720",
+      "name": "Youssoufa Moukoko",
+      "mention_start": 14294,
+      "begin": 14294,
+      "end": 14611,
+      "text": "Youssoufa Moukoko. Es gab ähm viele Gerüchte, viele Spekulationen am Ende auch von ihrem Sportdirektor ein Ultimatum bis Ende der Woche. Jetzt zeichnet sich ja ganz deutlich ab, dass Youssoufa Moukoko den BVB erhalten bleiben wird. Wie wichtig ist es für Sie, dass er bleibt und vor allem, dass jetzt Klarheit in dies"
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "467720",
+      "name": "Youssoufa Moukoko",
+      "mention_start": 14477,
+      "begin": 14477,
+      "end": 14794,
+      "text": "Youssoufa Moukoko den BVB erhalten bleiben wird. Wie wichtig ist es für Sie, dass er bleibt und vor allem, dass jetzt Klarheit in dieser Diskussion herrscht, die ja auch ein 18-jährigen Monate lang beschäftigt hat? Ja, na 100prozentige Klarheit ist ja glaube ich noch nicht da, aber wir freuen uns natürlich, dass es "
+    },
+    {
+      "key": "16/3839276",
+      "player_id": "467720",
+      "name": "Youssoufa Moukoko",
+      "mention_start": 16556,
+      "begin": 16556,
+      "end": 16873,
+      "text": "Youssoufa Moukoko bespricht. Also deshalb ich kann dazu nichts Negatives sagen. Ja, Zeit für eine Frage hätten wir noch, wenn jemand eine Frage hat. Sieht nicht so aus. Alle wunschlos glücklich. Dann danke dir, Edin. Danke euch und wir sehen uns dann wieder am Sonntag im Signal in Dunerpark. Bis dann, tschüss. Danke"
+    },
+    {
+      "key": "16/4096084",
+      "player_id": "370789",
+      "name": "Julian Ryerson",
+      "mention_start": 971,
+      "begin": 971,
+      "end": 1285,
+      "text": "Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen er hat sich leider am Innenband verletzt am Knie ich glaube die meisten haben die die Situation gesehen da müssen wir jetzt noch die nächsten Tage abwarten um eine finale Diagnose zu stellen genauere Ausfallzeit zu definieren aber er wird uns defin"
+    },
+    {
+      "key": "16/4096084",
+      "player_id": "193900",
+      "name": "Marius Wolf",
+      "mention_start": 575,
+      "begin": 575,
+      "end": 833,
+      "text": "Marius Wolf der umgeknickt ist am Sprunggelenk und da geht es aber auch um Tage wir also es wird eng für morgen aber da gehen wir davon aus dass es dann spätestens Anfang nächster Woche wieder gut ist leider schlimmer erwischt schlimmer erwischt hast hat es "
+    },
+    {
+      "key": "16/4096084",
+      "player_id": "106987",
+      "name": "Marcel Sabitzer",
+      "mention_start": 394,
+      "begin": 394,
+      "end": 575,
+      "text": "Marcel Sabitzer der hat ja den Schlag auf die Wade bekommen aber da ist die Hoffnung trotzdem groß dass er dann morgen noch zum Einsatz kommen kann das nächste Fragezeichen ist bei "
+    },
+    {
+      "key": "16/4096084",
+      "player_id": "504215",
+      "name": "Giovanni Reyna",
+      "mention_start": 94,
+      "begin": 94,
+      "end": 394,
+      "text": "Reyna die konnten jetzt die letzten beiden Tage auf dem Trainingsplatz stehen ge noch ein bisschen individualisiert aber Niklas konnte jetzt die letzten beiden Trainingseinheiten komplett durchführen s dass wir ausgehen dass beide morgen zur Verfügung stehen dann haben wir noch ein Fragezeichen bei "
+    },
+    {
+      "key": "16/4096084",
+      "player_id": "166601",
+      "name": "Niklas Süle",
+      "mention_start": 74,
+      "begin": 74,
+      "end": 94,
+      "text": "Niklas Süle und Gio "
+    },
+    {
+      "key": "16/4096084",
+      "player_id": "467720",
+      "name": "Youssoufa Moukoko",
+      "mention_start": 833,
+      "begin": 833,
+      "end": 971,
+      "text": "Youssoufa Moukoko er hat einen muskelfaseris im Oberschenkel und wird in diesem Jahr nicht mehr zum Einsatz kommen können und leider auch "
+    },
+    {
+      "key": "27/4373628",
+      "player_id": "17259",
+      "name": "Manuel Neuer",
+      "mention_start": 27919,
+      "begin": 27919,
+      "end": 28231,
+      "text": "Manuel Neuer sen Ulreich Daniel Perz dass wir einfach gemeinsam ja uns gegenseitig pushen wir uns entwickeln und da freue ich mich einfach drauf und das ist jetzt erstmal der der Start den ich den ich anpeile und die Intention einfach auch mich persönlich hier weiter zu entwickeln natürlich auf Strecke dann auc"
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "193004",
+      "name": "Waldemar Anton",
+      "mention_start": 4051,
+      "begin": 4051,
+      "end": 4353,
+      "text": "Anton quasi als Vizekapitän dann einfach? Ja, das ist der logische Schritt jetzt. Das ist der Waldi, Waldi ist Vizekapitän und ist ein absolut würdiger Kapitän für den Samstag. Dann geht es weiter mit Michael Bollenbacher. Was muss denn der neue Ersatz, auch wenn er nicht richtig zu ersetzen ist, von "
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "193004",
+      "name": "Waldemar Anton",
+      "mention_start": 8573,
+      "begin": 8573,
+      "end": 8878,
+      "text": "Anton jetzt für Samstag die Kapitän oder auf jeden Fall die ganze Saison? Ganz ehrlich, ich habe mir jetzt noch nicht allzu viel Gedanken gemacht. Der ist auf jeden Fall für Samstag der Kapitän und ich habe es vorhin schon gesagt, weil die ist, bringt alles, aber wirklich auch alles mit, um ein würdiger "
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "146310",
+      "name": "Wataru Endo",
+      "mention_start": 484,
+      "begin": 484,
+      "end": 795,
+      "text": "Wataru Endo soll zu Gesprächen sein. In England beim FC Liverpool soll den Medizincheck bereits absolviert haben. Was können Sie uns denn zu der Personalie sagen? Ich kann es einfach nur bestätigen. Das ist der Fall. Der Wataru ist freigegeben worden vom Club für Gespräche und dann auch entsprechend für den Me"
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "146310",
+      "name": "Wataru Endo",
+      "mention_start": 1186,
+      "begin": 1186,
+      "end": 1497,
+      "text": "Wataru Endo ist das Gesicht. Wie schnell lebe ich jetzt ja unfassbar, wie schnell lebe ich das Fußball geschafft ist. Wie geht es einem damit, wenn man dann so eine Nachricht aufbloppten sieht? Ja, man muss ja die Personalie ein bisschen differenzierter betrachten. Einerseits gibt es noch die Spielersicht. Jet"
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "146310",
+      "name": "Wataru Endo",
+      "mention_start": 1521,
+      "begin": 1521,
+      "end": 1832,
+      "text": "Wataru Endo, der jetzt mit 30 die Möglichkeit hat, zum FC Liverpool zu wechseln in die Premier League. Ich glaube, wir wissen alle. Er hat auch immer mal wieder in Interviews gesagt, das ist ein Traum von ihm. So gesehen gab es da relativ wenig Spielraum, auch von meiner Seite, dort etwas zu bewirken, etwas zu"
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "146310",
+      "name": "Wataru Endo",
+      "mention_start": 2786,
+      "begin": 2786,
+      "end": 3097,
+      "text": "Wataru Endo für den VfB Stuttgart. Und trotzdem werde ich jetzt ganz sicher nicht slamentieren anfangen. Das ist das auch, was ich nach innen gesagt habe und genauso auch nach außen sagen werde. Wir bedauern es, weil er uns sportlich fehlen wird und trotzdem trauen wir uns zu, insbesondere jetzt mal kurzfristi"
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "146310",
+      "name": "Wataru Endo",
+      "mention_start": 4353,
+      "begin": 4353,
+      "end": 4664,
+      "text": "Wataru Endo mitbringen? Sagen Sie da, es muss ein erfahrener aus Ihrer Sicht sein oder es kursieren ja diverse Namen, kann das auch irgendwie ein 21-22-Jähriger sein mit der Veranlagung hat mal über Jahre was zu entwickeln? Da will ich mich jetzt noch gar nicht festlegen. Eigentlich gesagt, grundsätzlich geht "
+    },
+    {
+      "key": "79/4095974",
+      "player_id": "146310",
+      "name": "Wataru Endo",
+      "mention_start": 18239,
+      "begin": 18239,
+      "end": 18543,
+      "text": "Endo-Wechsels zu Liverpool, dass es auch eine Auszeichnung ist für ihn, vielleicht auch für den VfB. Inwieweit glauben Sie, könnte es vielleicht eine Strahlwirkung haben im Gespräch mit potenziellen Nachfolgern, dass die sehen. Da wechselt jetzt jemand nach Liverpool. Da ist Sevilla an einem Spieler int"
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "195778",
+      "name": "Alexander Nübel",
+      "mention_start": 16404,
+      "begin": 16404,
+      "end": 16709,
+      "text": "Nübel dürfte es am wenigsten geschmeckt haben, dass sie sich auf die Defensive auf die Abläufe gegen Treffer in Belgrade sind. Sind Sie da ganz allgemein? Können Sie uns einmal einen Einblick geben, auch im Austausch mit Steffen Krebs, mit Alex Nübel, wie man diese Abläufe in der Defensive stabilisiert i"
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "195778",
+      "name": "Alexander Nübel",
+      "mention_start": 16649,
+      "begin": 16649,
+      "end": 16954,
+      "text": "Nübel, wie man diese Abläufe in der Defensive stabilisiert in der Liga? Ich sehe es ja eigentlich, aber ich glaube, 19 gegen Treffer nach 11 Spieltagen, das ist ja auch definitiv zu viel. Wie läuft es da? Wie arbeiten Sie da an dieser Problematik? Wir sind da alle im Austausch. Also natürlich, wenn es um"
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "448258",
+      "name": "Josha Vagnoman",
+      "mention_start": 10553,
+      "begin": 10553,
+      "end": 10867,
+      "text": "Josha Vagnoman. Das sah jetzt eher so aus, als ob die Idee nicht ganz aufgegangen wäre, was Sie davor gehabt haben. Ja, aber ich habe jetzt weniger Argumente, das in irgendeiner Form zu entkräften. Aber es gab davor, gab es Argumente, so zu entscheiden. Einerseits war Pascal oder Kalle, Pascal habe ich glaube ich"
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "195246",
+      "name": "Pascal Stenzel",
+      "mention_start": 10513,
+      "begin": 10513,
+      "end": 10553,
+      "text": "Pascal Stenzel rechts hinten und davor, "
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "455661",
+      "name": "Nick Woltemade",
+      "mention_start": 7882,
+      "begin": 7882,
+      "end": 8196,
+      "text": "Nick Woltemade hier nach Stuttgart geholt haben. Jetzt war der in der Champions League nicht spielberechtigt, Justin Diehl auch nicht, aber gut, er wird jetzt nicht dabei sein. Ist denn Nick Woltemade eine Option für morgen, auch gerade gegen sein Ex-Glob, dann sind sie generell auch Umstellungen nach dem Spiel i"
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "455661",
+      "name": "Nick Woltemade",
+      "mention_start": 8068,
+      "begin": 8068,
+      "end": 8382,
+      "text": "Nick Woltemade eine Option für morgen, auch gerade gegen sein Ex-Glob, dann sind sie generell auch Umstellungen nach dem Spiel in Belgrad? Kann er da eine Option sein? Er kann da eine Option sein. Wir sind soweit, ehrlich gesagt, noch nicht. Natürlich haben wir die ersten Gedanken schon durchspielt gestern Nachmi"
+    },
+    {
+      "key": "79/4373494",
+      "player_id": "455661",
+      "name": "Nick Woltemade",
+      "mention_start": 8951,
+      "begin": 8951,
+      "end": 9265,
+      "text": "Nick Woltemade, wie er sich so macht, wo er noch stärker werden muss, wie Sie ihn im Moment sehen? Ja, klar. Ich sehe eine Entwicklung bei ihm jetzt schon. Er hat ja auch eine ganz gute Quote. Er hat gerade aufgrund der Konkurrenz oder so, noch nicht die Spielzeit, die er sich gerne auch hätte. Aber er ist natürl"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source_hash": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+  "checks": [
+    {
+      "block": 0,
+      "n": 27,
+      "hits": 223
+    },
+    {
+      "block": 1,
+      "n": 72,
+      "hits": 591
+    },
+    {
+      "block": 2,
+      "n": 89,
+      "hits": 691
+    }
+  ],
+  "split_checks": [
+    {
+      "cutoff": "2023-07-01",
+      "train": 28,
+      "last_train_game": "2023-05-27",
+      "first_validation_pk": "2023-08-10"
+    },
+    {
+      "cutoff": "2024-07-01",
+      "train": 101,
+      "last_train_game": "2024-05-18",
+      "first_validation_pk": "2024-08-24"
+    },
+    {
+      "cutoff": "2025-07-01",
+      "train": 191,
+      "last_train_game": "2025-05-17",
+      "first_validation_pk": "2025-08-15"
+    }
+  ],
+  "duplicate_texts": 0,
+  "missing_sources": 78
+}

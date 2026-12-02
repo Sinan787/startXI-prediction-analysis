@@ -1,0 +1,47 @@
+{
+  "created_utc": "2026-11-28T12:03:28.726291+00:00",
+  "source_hash": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+  "code_hash": "e754ebef05811367fe6f9361345c6ac533cb392ac74ffd2cc87e305d9e569eab",
+  "models_hash": "af01a1aef2b8b2d073a542f17ecfb3f0f3b71d9a4f535bc43abedcc73898e9e7",
+  "splits_hash": "f974a04d6897569b056565bd255c031f37b39b87d4570a12b90040b41908d2e2",
+  "seed": 61,
+  "primary": "D-B",
+  "blocks": [
+    2,
+    4,
+    6
+  ],
+  "bootstrap_n": 5000,
+  "practical_threshold": 0.5,
+  "rules": {
+    "out": "\\b(f[aä]llt (?:morgen |am \\w+ )?aus|wird (?:morgen )?fehlen|steht (?:morgen )?nicht zur verf[uü]gung|kann (?:morgen )?nicht spielen)\\b",
+    "doubtful": "\\b(ist (?:noch )?fraglich|einsatz ist (?:noch )?offen|m[uü]ssen (?:wir )?abwarten)\\b",
+    "return": "\\b(wieder (?:im |ins |mit dem )?(?:mannschafts)?training|wieder (?:mit)?trainiert)\\b",
+    "start_promise": "\\b(wird (?:morgen )?(?:von beginn an spielen|in der startelf stehen)|spielt morgen von anfang an)\\b"
+  },
+  "history_features": [
+    "last_start",
+    "rate3",
+    "rate10",
+    "history_count",
+    "days_since_start"
+  ],
+  "text_features": [
+    "mentions",
+    "mentioned",
+    "out",
+    "doubtful",
+    "return",
+    "start_promise",
+    "question_only",
+    "speaker_unknown"
+  ],
+  "exclusions": [],
+  "human_annotation": "pending",
+  "speaker_extraction": "conservative heuristic, unvalidated",
+  "software": {
+    "python": "3.11.17 (main, Oct  1 2026, 00:48:48) [Clang 17.0.0 (clang-1700.6.4.2)]",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "include": false,
+  "package_available": false,
+  "model_cached": false,
+  "reason": "Verfügbarkeit geprüft. Vorgesehener Encoder und dessen Bibliothek fehlen lokal. Optionalen Download und Ressourcenpilot ausgelassen; Hauptversuch A-D ausgeführt."
+}

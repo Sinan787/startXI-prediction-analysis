@@ -1,0 +1,15 @@
+{
+  "tasks": 30,
+  "processed": 30,
+  "invalid": 2,
+  "labels": {
+    "doubtful": 18,
+    "none": 5,
+    "out": 0,
+    "return": 0,
+    "start_promise": 5
+  },
+  "seconds": 17.808,
+  "scope": "all detected historical-pool name mentions in five full development PKs; limited local contexts",
+  "model_calls_this_invocation": 30
+}

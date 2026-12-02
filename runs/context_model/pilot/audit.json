@@ -1,0 +1,110 @@
+{
+  "scope": "seven selected windows from five development PKs; no human reference",
+  "windows": 7,
+  "pk_count": 5,
+  "json_parseable": 0,
+  "model_valid_signals": 0,
+  "rule_signals": 6,
+  "rule_windows_with_signals": 4,
+  "seconds_sum": 101.874,
+  "b_prediction_available_keys": [
+    "16/4096084",
+    "27/4373628",
+    "79/4095974",
+    "79/4373494"
+  ],
+  "windows_detail": [
+    {
+      "key": "16/3839276",
+      "kind": "opening",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [
+        {
+          "player_id": "100986",
+          "status": "out"
+        }
+      ],
+      "prompt_tokens": 1201,
+      "seconds": 17.064
+    },
+    {
+      "key": "16/3839276",
+      "kind": "known_case",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [
+        {
+          "player_id": "100986",
+          "status": "out"
+        }
+      ],
+      "prompt_tokens": 805,
+      "seconds": 13.652
+    },
+    {
+      "key": "16/4096084",
+      "kind": "opening",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [
+        {
+          "player_id": "467720",
+          "status": "out"
+        },
+        {
+          "player_id": "370789",
+          "status": "out"
+        }
+      ],
+      "prompt_tokens": 1100,
+      "seconds": 13.633
+    },
+    {
+      "key": "16/4096084",
+      "kind": "known_case",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [
+        {
+          "player_id": "467720",
+          "status": "out"
+        },
+        {
+          "player_id": "370789",
+          "status": "out"
+        }
+      ],
+      "prompt_tokens": 802,
+      "seconds": 14.202
+    },
+    {
+      "key": "27/4373628",
+      "kind": "opening",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [],
+      "prompt_tokens": 1103,
+      "seconds": 13.854
+    },
+    {
+      "key": "79/4095974",
+      "kind": "opening",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [],
+      "prompt_tokens": 1088,
+      "seconds": 15.183
+    },
+    {
+      "key": "79/4373494",
+      "kind": "opening",
+      "parseable": false,
+      "model_valid": 0,
+      "rule_signals": [],
+      "prompt_tokens": 1197,
+      "seconds": 14.286
+    }
+  ],
+  "interpretation": "No validated model signals can change the B ranking. Rule outputs are unverified detections, not true positives."
+}

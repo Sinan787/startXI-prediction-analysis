@@ -1,0 +1,16 @@
+{
+  "source_hash": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+  "code_hash": "b28b067bc2ed0f547a38eccf33b503cddfb8f090e9645d81dd2ebea10902fcde",
+  "extractor_hash": "378a1d0a97d715a4db18b94403815c462d70d8bb7fd701a587821c73aa608f9f",
+  "rules": {
+    "out": "\\b(?:wird\\b.{0,130}?\\b(?:fehlen|nicht (?:mehr )?zur verfugung stehen|nicht mehr zum einsatz kommen)|fallt\\b.{0,50}?\\baus)\\b",
+    "doubtful": "\\b(?:ist (?:noch )?fraglich|einsatz (?:ist |bleibt )?offen)\\b",
+    "return": "\\b(?:wieder (?:im |ins |mit dem )?(?:mannschafts)?training|wieder (?:mit)?trainiert)\\b",
+    "start_promise": "\\b(?:wird (?:morgen )?(?:von beginn an spielen|in der startelf stehen)|spielt (?:morgen )?von anfang an)\\b"
+  },
+  "seed": 61,
+  "scope": "exploratory development only; fold1 status posthoc; fold2 uses earlier examples but validation already known",
+  "human_labels": "pending",
+  "seconds": 2.8288705000304617,
+  "peak_rss": 200261632
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Meunier",
+    "text": "Thomas Meunier, der sich im Trainingslager verletzt hat. der wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können.",
+    "prompt": "Classify only the stated availability of Meunier. Return one label. Examples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none. \"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful. \"X ist wieder im Training\" -> return. \"X wird von Beginn an spielen\" -> start_promise. Apply negation carefully.\nPassage: Thomas Meunier, der sich im Trainingslager verletzt hat. der wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können.\nLabel:",
+    "expected": "out",
+    "raw": "out"
+  },
+  {
+    "name": "Ryerson",
+    "text": "Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen er hat sich leider am Innenband verletzt am Knie",
+    "prompt": "Classify only the stated availability of Ryerson. Return one label. Examples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none. \"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful. \"X ist wieder im Training\" -> return. \"X wird von Beginn an spielen\" -> start_promise. Apply negation carefully.\nPassage: Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen er hat sich leider am Innenband verletzt am Knie\nLabel:",
+    "expected": "out",
+    "raw": "out"
+  },
+  {
+    "name": "Müller",
+    "text": "Müller wird nicht fehlen.",
+    "prompt": "Classify only the stated availability of Müller. Return one label. Examples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none. \"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful. \"X ist wieder im Training\" -> return. \"X wird von Beginn an spielen\" -> start_promise. Apply negation carefully.\nPassage: Müller wird nicht fehlen.\nLabel:",
+    "expected": "none",
+    "raw": "none"
+  },
+  {
+    "name": "Müller",
+    "text": "Müller wird fehlen? Das wissen wir noch nicht.",
+    "prompt": "Classify only the stated availability of Müller. Return one label. Examples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none. \"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful. \"X ist wieder im Training\" -> return. \"X wird von Beginn an spielen\" -> start_promise. Apply negation carefully.\nPassage: Müller wird fehlen? Das wissen wir noch nicht.\nLabel:",
+    "expected": "doubtful",
+    "raw": "doubtful"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Meunier",
+    "text": "Thomas Meunier, der sich im Trainingslager verletzt hat. der wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können.",
+    "expected": "out",
+    "raw": "out"
+  },
+  {
+    "name": "Ryerson",
+    "text": "Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen er hat sich leider am Innenband verletzt am Knie",
+    "expected": "out",
+    "raw": "out"
+  },
+  {
+    "name": "Müller",
+    "text": "Müller wird nicht fehlen.",
+    "expected": "none",
+    "raw": "out"
+  },
+  {
+    "name": "Müller",
+    "text": "Müller wird fehlen? Das wissen wir noch nicht.",
+    "expected": "doubtful",
+    "raw": "out"
+  }
+]

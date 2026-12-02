@@ -1,0 +1,14 @@
+[
+  {
+    "prompt": "Max Beispiel wird uns mehrere Wochen fehlen. Welcher Spieler fällt aus?",
+    "raw": "Es scheint, dass Sie sich an einen Sportwettbewerb oder ein Sportturnier erinnern. Wenn Sie wissen möchten, welcher Spieler ausfällt, müssten Sie mehr Informationen über den aktuellen Stand und die Teams wissen. \n\nWenn Sie jedoch nur fragen, welcher Spieler ausfällt, ohne spezifische Informationen zu nennen, kann ich Ihnen keine genauen Antworten geben. Es wäre hilfreicher, wenn Sie die aktuellen Standorte und Teams beschreiben könnten, damit ich Ihnen eine genaue Antwort geben kann."
+  },
+  {
+    "prompt": "Extract injuries. Return JSON with player name and evidence. Text: Thomas Meunier wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können.",
+    "raw": "```json\n[\n    {\n        \"player_name\": \"Thomas Meunier\",\n        \"evidence\": \"wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können\"\n    }\n]\n```"
+  },
+  {
+    "prompt": "Antworte nur mit JSON. Kandidaten: 900001=Max Beispiel. Text: Max Beispiel wird uns mehrere Wochen fehlen. Welche Spieler fallen aus?",
+    "raw": "{\"900001\": \"Max Beispiel wird uns mehrere Wochen fehlen. Welche Spieler fallen aus?\"}"
+  }
+]

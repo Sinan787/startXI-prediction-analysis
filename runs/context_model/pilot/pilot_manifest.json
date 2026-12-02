@@ -1,0 +1,30 @@
+{
+  "model_repo": "Qwen/Qwen2.5-0.5B-Instruct",
+  "reason": "MLX 3B konnte wegen fehlendem Metal-Gerät nicht gestartet werden; CPU-Fallback 0.5B",
+  "model_files": [
+    {
+      "name": "model.safetensors",
+      "sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe"
+    }
+  ],
+  "data_sha256": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+  "prompt_sha256": "d0629abab7533f45ce75fb42ce69352dbab90ff72c7d00e29921abb235cbfe37",
+  "pilot_keys": [
+    "16/3839276",
+    "16/4096084",
+    "27/4373628",
+    "79/4095974",
+    "79/4373494"
+  ],
+  "elapsed_seconds": 102.724,
+  "peak_rss_bytes": 3003678720,
+  "annotation_status": "pending",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "pilot_code_sha256": "b7574054fa1fcb0dc1775b3d4f4f1e9bee3f1b51eb1120abde3f03b1469ffb54",
+  "window_policy": "first 2800 characters per PK; additionally 1500 character targeted window for two known cases",
+  "max_new_tokens": 360,
+  "cpu_threads": 2,
+  "planned_model_repo": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "planned_model_revision": "4f83f8f146fdf28b512a06562b671d7af4fab457",
+  "planned_model_sha256": "f212cf6fb9923281a09c135e05d43a052ee5ef7121f5b1dc0b0fb2de80f97cfd"
+}

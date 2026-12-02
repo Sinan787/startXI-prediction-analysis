@@ -1,0 +1,8 @@
+{
+  "seconds": 1.369601208018139,
+  "peak_rss_bytes": 132448256,
+  "n_pilot": 5,
+  "leak_checks": "passed",
+  "python": "3.11.17 (main, Oct  1 2026, 00:48:48) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "sklearn": "1.9.1"
+}

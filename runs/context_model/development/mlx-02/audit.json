@@ -1,0 +1,93 @@
+{
+  "backend": "mlx",
+  "windows": 7,
+  "first_success": 7,
+  "success": 7,
+  "open_windows": 0,
+  "empty_windows": 7,
+  "unique_signals": 0,
+  "rejected_items": 0,
+  "model_calls": 7,
+  "seconds": 25.429,
+  "peak_rss_bytes": 1692057600,
+  "scope": "seven development excerpts; human reference pending",
+  "detail": [
+    {
+      "key": "16/3839276",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    },
+    {
+      "key": "16/3839276",
+      "kind": "known_case",
+      "window_start": 0,
+      "window_length": 1290,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    },
+    {
+      "key": "16/4096084",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    },
+    {
+      "key": "16/4096084",
+      "kind": "known_case",
+      "window_start": 471,
+      "window_length": 1500,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    },
+    {
+      "key": "27/4373628",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    },
+    {
+      "key": "79/4095974",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    },
+    {
+      "key": "79/4373494",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800,
+      "attempts": 1,
+      "first_success": true,
+      "success": true,
+      "empty": true,
+      "signals": []
+    }
+  ]
+}

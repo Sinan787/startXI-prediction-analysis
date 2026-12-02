@@ -1,0 +1,4 @@
+{
+  "method": "5-word shingle Jaccard >=0.8; supplementary audit after frozen test; no exclusions or refit",
+  "pairs": []
+}

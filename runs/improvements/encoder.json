@@ -1,0 +1,1 @@
+{"model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2", "revision": null, "dimension": 384, "batch": 4, "device": "cpu", "seconds": 28.29048712499207, "peak_rss": 1002700800}

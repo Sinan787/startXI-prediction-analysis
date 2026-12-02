@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-02",
+  "verified_unchanged_evidence": [
+    {
+      "original": "runs/kontextmodell_reparatur/diagnose.json",
+      "current": "runs/context_model/development/diagnostics.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status_diagnose.json",
+      "current": "runs/context_model/development/status_diagnostics.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status_control_final.json",
+      "current": "runs/context_model/development/status_control_final.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status_diagnose_fewshot.json",
+      "current": "runs/context_model/development/status_diagnostics_fewshot.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/diagnose2.json",
+      "current": "runs/context_model/development/diagnostics_v2.json"
+    },
+    {
+      "original": "runs/verbesserung/effective_training.csv",
+      "current": "runs/improvements/effective_training.csv"
+    },
+    {
+      "original": "runs/verbesserung/prognosen.csv",
+      "current": "runs/improvements/predictions.csv"
+    },
+    {
+      "original": "runs/verbesserung/encoder.json",
+      "current": "runs/improvements/encoder.json"
+    },
+    {
+      "original": "runs/verbesserung/spiele.csv",
+      "current": "runs/improvements/games.csv"
+    },
+    {
+      "original": "runs/verbesserung/requirements.txt",
+      "current": "runs/improvements/requirements.txt"
+    },
+    {
+      "original": "runs/verbesserung/kennzahlen.json",
+      "current": "runs/improvements/metrics.json"
+    },
+    {
+      "original": "runs/verbesserung/diagnose_zaehlungen.json",
+      "current": "runs/improvements/diagnostic_counts.json"
+    },
+    {
+      "original": "runs/verbesserung/embedding_manifest.json",
+      "current": "runs/improvements/embedding_manifest.json"
+    },
+    {
+      "original": "runs/verbesserung/encoder_pilot.json",
+      "current": "runs/improvements/encoder_pilot.json"
+    },
+    {
+      "original": "runs/verbesserung/embeddings.npy",
+      "current": "runs/improvements/embeddings.npy"
+    },
+    {
+      "original": "runs/verbesserung/protocol.json",
+      "current": "runs/improvements/protocol.json"
+    },
+    {
+      "original": "runs/verbesserung/signals.csv",
+      "current": "runs/improvements/signals.csv"
+    },
+    {
+      "original": "runs/kontextmodell/audit.json",
+      "current": "runs/context_model/pilot/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell/pilot_manifest.json",
+      "current": "runs/context_model/pilot/pilot_manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell/pilot_v2.jsonl",
+      "current": "runs/context_model/pilot/pilot_v2.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell/pilot.jsonl",
+      "current": "runs/context_model/pilot/pilot.jsonl"
+    },
+    {
+      "original": "runs/main/models.pkl",
+      "current": "runs/main/models.pkl"
+    },
+    {
+      "original": "runs/main/splits.csv",
+      "current": "runs/main/splits.csv"
+    },
+    {
+      "original": "runs/main/dev_metrics.csv",
+      "current": "runs/main/dev_metrics.csv"
+    },
+    {
+      "original": "runs/main/report_resources.json",
+      "current": "runs/main/report_resources.json"
+    },
+    {
+      "original": "runs/main/audit.json",
+      "current": "runs/main/audit.json"
+    },
+    {
+      "original": "runs/main/final_predictions.csv",
+      "current": "runs/main/final_predictions.csv"
+    },
+    {
+      "original": "runs/main/final_resources.json",
+      "current": "runs/main/final_resources.json"
+    },
+    {
+      "original": "runs/main/calibration.csv",
+      "current": "runs/main/calibration.csv"
+    },
+    {
+      "original": "runs/main/per_game.csv",
+      "current": "runs/main/per_game.csv"
+    },
+    {
+      "original": "runs/main/dev_predictions.csv",
+      "current": "runs/main/dev_predictions.csv"
+    },
+    {
+      "original": "runs/main/metrics.csv",
+      "current": "runs/main/metrics.csv"
+    },
+    {
+      "original": "runs/main/final_checkpoint.json",
+      "current": "runs/main/final_checkpoint.json"
+    },
+    {
+      "original": "runs/main/freeze_resources.json",
+      "current": "runs/main/freeze_resources.json"
+    },
+    {
+      "original": "runs/main/comparison.json",
+      "current": "runs/main/comparison.json"
+    },
+    {
+      "original": "runs/main/annotation_sample.csv",
+      "current": "runs/main/annotation_sample.csv"
+    },
+    {
+      "original": "runs/main/pilot_resources.json",
+      "current": "runs/main/pilot_resources.json"
+    },
+    {
+      "original": "runs/main/complete.json",
+      "current": "runs/main/complete.json"
+    },
+    {
+      "original": "runs/main/develop_resources.json",
+      "current": "runs/main/develop_resources.json"
+    },
+    {
+      "original": "runs/main/near_duplicates.json",
+      "current": "runs/main/near_duplicates.json"
+    },
+    {
+      "original": "runs/main/encoder_decision.json",
+      "current": "runs/main/encoder_decision.json"
+    },
+    {
+      "original": "runs/main/pilot.json",
+      "current": "runs/main/pilot.json"
+    },
+    {
+      "original": "runs/main/encoder-pilot_resources.json",
+      "current": "runs/main/encoder-pilot_resources.json"
+    },
+    {
+      "original": "runs/main/resources_start.json",
+      "current": "runs/main/resources_start.json"
+    },
+    {
+      "original": "runs/main/status_coverage.json",
+      "current": "runs/main/status_coverage.json"
+    },
+    {
+      "original": "runs/main/freeze.json",
+      "current": "runs/main/freeze.json"
+    },
+    {
+      "original": "runs/folge_validierung/prognosen.csv",
+      "current": "runs/followup/predictions.csv"
+    },
+    {
+      "original": "runs/folge_validierung/spiele.csv",
+      "current": "runs/followup/games.csv"
+    },
+    {
+      "original": "runs/folge_validierung/kennzahlen.json",
+      "current": "runs/followup/metrics.json"
+    },
+    {
+      "original": "runs/main/source/startelf.py",
+      "current": "docs/provenance/historical_sources.zip::runs/main/source/startelf.py"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4373494.txt",
+      "current": "runs/improvements/texts/79_4373494.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4095974.txt",
+      "current": "runs/improvements/texts/79_4095974.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_4312022.txt",
+      "current": "runs/improvements/texts/16_4312022.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4373644.txt",
+      "current": "runs/improvements/texts/27_4373644.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_4222797.txt",
+      "current": "runs/improvements/texts/16_4222797.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4373783.txt",
+      "current": "runs/improvements/texts/27_4373783.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4445043.txt",
+      "current": "runs/improvements/texts/27_4445043.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/annotation.csv",
+      "current": "runs/improvements/person2/annotation.csv"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4373426.txt",
+      "current": "runs/improvements/texts/27_4373426.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4373817.txt",
+      "current": "runs/improvements/texts/27_4373817.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_4096066.txt",
+      "current": "runs/improvements/texts/16_4096066.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_3839276.txt",
+      "current": "runs/improvements/texts/16_3839276.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4373627.txt",
+      "current": "runs/improvements/texts/79_4373627.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4373628.txt",
+      "current": "runs/improvements/texts/27_4373628.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4570630.txt",
+      "current": "runs/improvements/texts/79_4570630.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_4096084.txt",
+      "current": "runs/improvements/texts/16_4096084.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4373834.txt",
+      "current": "runs/improvements/texts/79_4373834.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4445104.txt",
+      "current": "runs/improvements/texts/27_4445104.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/27_4373463.txt",
+      "current": "runs/improvements/texts/27_4373463.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_4096183.txt",
+      "current": "runs/improvements/texts/16_4096183.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4373529.txt",
+      "current": "runs/improvements/texts/79_4373529.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_4096219.txt",
+      "current": "runs/improvements/texts/16_4096219.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4096109.txt",
+      "current": "runs/improvements/texts/79_4096109.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/79_4096268.txt",
+      "current": "runs/improvements/texts/79_4096268.txt"
+    },
+    {
+      "original": "runs/verbesserung/person2/16_3839547.txt",
+      "current": "runs/improvements/texts/16_3839547.txt"
+    },
+    {
+      "original": "runs/verbesserung/source/verbesserung.py",
+      "current": "docs/provenance/historical_sources.zip::runs/verbesserung/source/verbesserung.py"
+    },
+    {
+      "original": "runs/verbesserung/source/einsatzhinweise.py",
+      "current": "docs/provenance/historical_sources.zip::runs/verbesserung/source/einsatzhinweise.py"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4373494.txt",
+      "current": "runs/improvements/texts/79_4373494.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4095974.txt",
+      "current": "runs/improvements/texts/79_4095974.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_4312022.txt",
+      "current": "runs/improvements/texts/16_4312022.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4373644.txt",
+      "current": "runs/improvements/texts/27_4373644.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_4222797.txt",
+      "current": "runs/improvements/texts/16_4222797.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4373783.txt",
+      "current": "runs/improvements/texts/27_4373783.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4445043.txt",
+      "current": "runs/improvements/texts/27_4445043.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/annotation.csv",
+      "current": "runs/improvements/person1/annotation.csv"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4373426.txt",
+      "current": "runs/improvements/texts/27_4373426.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4373817.txt",
+      "current": "runs/improvements/texts/27_4373817.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_4096066.txt",
+      "current": "runs/improvements/texts/16_4096066.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_3839276.txt",
+      "current": "runs/improvements/texts/16_3839276.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4373627.txt",
+      "current": "runs/improvements/texts/79_4373627.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4373628.txt",
+      "current": "runs/improvements/texts/27_4373628.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4570630.txt",
+      "current": "runs/improvements/texts/79_4570630.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_4096084.txt",
+      "current": "runs/improvements/texts/16_4096084.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4373834.txt",
+      "current": "runs/improvements/texts/79_4373834.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4445104.txt",
+      "current": "runs/improvements/texts/27_4445104.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/27_4373463.txt",
+      "current": "runs/improvements/texts/27_4373463.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_4096183.txt",
+      "current": "runs/improvements/texts/16_4096183.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4373529.txt",
+      "current": "runs/improvements/texts/79_4373529.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_4096219.txt",
+      "current": "runs/improvements/texts/16_4096219.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4096109.txt",
+      "current": "runs/improvements/texts/79_4096109.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/79_4096268.txt",
+      "current": "runs/improvements/texts/79_4096268.txt"
+    },
+    {
+      "original": "runs/verbesserung/person1/16_3839547.txt",
+      "current": "runs/improvements/texts/16_3839547.txt"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-01/audit.json",
+      "current": "runs/context_model/development/mlx-01/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-01/manifest.json",
+      "current": "runs/context_model/development/mlx-01/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-01/attempts.jsonl",
+      "current": "runs/context_model/development/mlx-01/attempts.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-01/audit.json",
+      "current": "runs/context_model/development/status-01/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-01/manifest.json",
+      "current": "runs/context_model/development/status-01/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-01/attempts.jsonl",
+      "current": "runs/context_model/development/status-01/attempts.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/source/kontextmodell_status.py",
+      "current": "docs/provenance/historical_sources.zip::runs/kontextmodell_reparatur/source/kontextmodell_status.py"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/source/startelf.py",
+      "current": "docs/provenance/historical_sources.zip::runs/kontextmodell_reparatur/source/startelf.py"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/source/kontextmodell_diagnose.py",
+      "current": "docs/provenance/historical_sources.zip::runs/kontextmodell_reparatur/source/kontextmodell_diagnose.py"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/source/kontextmodell_audit.py",
+      "current": "docs/provenance/historical_sources.zip::runs/kontextmodell_reparatur/source/kontextmodell_audit.py"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/source/kontextmodell_pilot.py",
+      "current": "docs/provenance/historical_sources.zip::runs/kontextmodell_reparatur/source/kontextmodell_pilot.py"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/source/einsatzhinweise.py",
+      "current": "docs/provenance/historical_sources.zip::runs/kontextmodell_reparatur/source/einsatzhinweise.py"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/cpu-01/manifest.json",
+      "current": "runs/context_model/development/cpu-01/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/cpu-01/attempts.jsonl",
+      "current": "runs/context_model/development/cpu-01/attempts.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-02/audit.json",
+      "current": "runs/context_model/development/mlx-02/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-02/manifest.json",
+      "current": "runs/context_model/development/mlx-02/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-02/attempts.jsonl",
+      "current": "runs/context_model/development/mlx-02/attempts.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-03/audit.json",
+      "current": "runs/context_model/development/status-03/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-03/manifest.json",
+      "current": "runs/context_model/development/status-03/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-03/attempts.jsonl",
+      "current": "runs/context_model/development/status-03/attempts.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-03/audit.json",
+      "current": "runs/context_model/development/mlx-03/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-03/manifest.json",
+      "current": "runs/context_model/development/mlx-03/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/mlx-03/attempts.jsonl",
+      "current": "runs/context_model/development/mlx-03/attempts.jsonl"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-02/audit.json",
+      "current": "runs/context_model/development/status-02/audit.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-02/manifest.json",
+      "current": "runs/context_model/development/status-02/manifest.json"
+    },
+    {
+      "original": "runs/kontextmodell_reparatur/status-02/attempts.jsonl",
+      "current": "runs/context_model/development/status-02/attempts.jsonl"
+    },
+    {
+      "original": "data/raw/pk_startelf_datensatz.csv",
+      "current": "data/raw/pk_startelf_datensatz.csv"
+    }
+  ],
+  "checks": {
+    "existing_regression_tests": "7 passed",
+    "local_markdown_links": "all targets exist",
+    "python_source_syntax": "all active modules parsed",
+    "baseline_report_generation": "passed on temporary copy",
+    "completed_historical_resume": "passed on temporary copy",
+    "original_dataset": "unchanged; SHA-256 verified",
+    "model_inference": "not rerun"
+  },
+  "files_sha256": {
+    "requirements.txt": "6b82e2fd4d8597b008bcd33a6a277bf84a3e21550d26134169cf0a5b130c416a",
+    "Makefile": "fa7c9c5ddad3856617a28e6a3bd6e9a57c8b7feddf436fcaa14d48921e9c6ea0",
+    "README.md": "202b8d5f4547a4356e7dad9c113a641976cb0b312d00894fb7e46818d0204b90",
+    ".gitignore": "24e208c3da7e8cb37581afa2709959b632141b1ceca0c61537c4ffe360c670c2",
+    "tests/test_availability.py": "fbc138ccf40ef5f2deec86e13640bb96442b248d803a24385a5a9cfb33baa99f",
+    "tests/test_context_model.py": "14f034fe8c6e10b2fe1ed9993a78e42ca3f39e0896297f2b0b681f18f9bc1d01",
+    "docs/STUDY_REPORT.md": "573ed58a26e2c4af79b6bb2208a9f9cedc722d4f55a94abbe780c23693118bd1",
+    "docs/RESEARCH_PLAN.md": "5a7a61074e41a85b1070b396fa43e25f50d90ba9ba77ed27acc4e441e4b5cd6c",
+    "docs/REPRODUCIBILITY.md": "497b90ffa3df04e0c6725c451816b41361720f6baa515cab8bdfd358d2321748",
+    "runs/README.md": "4f517ee2487d950b54875d7f1c04418b9fe1e0d10b24a6c44761d87ecb6e52e7",
+    "src/context_diagnostics.py": "4c2eadf5ee8f66acac587f8a8e04cb31361b1809ed0e057b13f5a28adb84644a",
+    "src/improvements.py": "009dc267822fdcb1ff1f1927ce1e818cc97e056f304e04d13382cf2581769618",
+    "src/improvement_report.py": "9eaeedcaec997c8a021a99043ec624e1985f9cf7333c7ef856cc9f3a46fd2543",
+    "src/lineup.py": "bf893af938402489899ce09538338f4e85ef398d39c16449fe4c6ecd414917ec",
+    "src/followup.py": "f4667511ed03718b3f36a259bac5dfb150964c5d6033da8bc911d29f61d50c7f",
+    "src/context_status.py": "419c79666807b3b76d733e0bf96479106881cfbe754b630f7904bc6dabd117cf",
+    "src/context_pilot.py": "c0a7ba24865d18f31949beff84d4c47d181e237a81b0314fbf00e687addb128c",
+    "src/availability.py": "d12b67f091b59d09872017ab004b23e0e7da198633e2017c7899d51a9d56a313",
+    "src/context_audit.py": "c46994ad80917664cc2d66715505606fbedd4d84500a662b4c094f763ef19b57",
+    "runs/followup/metrics.json": "68980351275418a33ecca6de48b87fb3c60bd4bf128da2aa870d8db8748c7306",
+    "runs/followup/report.md": "514c5f0b1413234ee7d94173a812ede3c1cb47f0694394202db18d00b75a2129",
+    "runs/followup/predictions.csv": "247a1ee6d721ed93dd24edf2614f1b0322272f8400bdc82877d791cac15849e1",
+    "runs/followup/games.csv": "c0084fe501eb4858cdc407b13d9ce57199ed36432ee5df17c5ac63898f40d24a",
+    "runs/context_model/README.md": "1f6268ac82efb931641ae55cb39e595dfaf876700a4a6a0c188ad7f450d36e68",
+    "runs/improvements/metrics.json": "6d64b48f10c0472c2dd4cf87b2d3af07ab11826a1ec15aabc057e4602f39784d",
+    "runs/improvements/effective_training.csv": "b28b914972374cdf1fd745331cde1bf89ba045742d89c135e8b2230075b482d1",
+    "runs/improvements/encoder.json": "4bf2b3c141e1d020a5988edb1742e7f8330987935792c739795f9417370f13ca",
+    "runs/improvements/diagnostic_counts.json": "b103db1d274b9df7a26c856b97393c7cf901e870f2727da1469cb998e75e5be3",
+    "runs/improvements/requirements.txt": "1604325c2678c04e41642005160980d57e104197baefdd73540980f06d62a122",
+    "runs/improvements/report.md": "793c90cb61ba08d260f4ca8765cda4d7eecc72f03735c7dff5f88e93146ecc78",
+    "runs/improvements/predictions.csv": "46f50c62b1059fd0d014e53a8acce825980ad91d2eca0b65befcc74eb28f76f1",
+    "runs/improvements/embedding_manifest.json": "0ae4364ab2210ba01e96685d0fbe5668b06d62f5e2910e4c756af236ce1d2a1a",
+    "runs/improvements/encoder_pilot.json": "cd95cda50a9bf5a641ef2ac32cfd726e92007a73c8a993890d5c66162bacbafd",
+    "runs/improvements/games.csv": "92daa5b5145a74c10030b82a24b5826dcbeab031b1bc1e44d0a4f622a27cc26e",
+    "runs/improvements/embeddings.npy": "9d6dfb3b688a09e4fdf4e1a8ae63f0bf1d8d73dcf59095231d49dd939e94f1db",
+    "runs/improvements/protocol.json": "1f8d26bba0984ef26efdd12f124de2928a7b5750ab6d059f603d6526d16970b4",
+    "runs/improvements/ANNOTATION.md": "8e6b22607508e0fdee8f876c2c973f87f23fe60738a681bf2406b9838f40e516",
+    "runs/improvements/signals.csv": "ee71238f9b3a475bd93707bc88dcc64571d477adcc2b72173b3a9d231f229cb5",
+    "runs/main/models.pkl": "af01a1aef2b8b2d073a542f17ecfb3f0f3b71d9a4f535bc43abedcc73898e9e7",
+    "runs/main/splits.csv": "f974a04d6897569b056565bd255c031f37b39b87d4570a12b90040b41908d2e2",
+    "runs/main/dev_metrics.csv": "594c06b22a58cd2d747e645a3025f2d7e4c5465b901f62efb5cafcd328a35e3e",
+    "runs/main/report_resources.json": "5453e2bbc6f0dba252f547f646506beb31f03e3c4e67323bbe36eb671c8cf78b",
+    "runs/main/audit.json": "39bcb9a313dae7951851b3d4e79027dc31f2ff197d2f396b34567ebcb6a4254d",
+    "runs/main/final_predictions.csv": "fd1105152f577509a9a7b057394b6a78fd60570c1d619e1c5afec4a3f8884621",
+    "runs/main/final_resources.json": "a684e4b1c9125a4137d87d7d76f54140b749114216c8741994a6c1e2a28fd31a",
+    "runs/main/calibration.csv": "a0c359ef94541d8067f84aaa10970021e45a8ef12d25da421d39a8dea57296eb",
+    "runs/main/per_game.csv": "b53d96b4f19ba0aef78d52db7c2ce2a8656d98060b5b6d7e9184aa35979a5da2",
+    "runs/main/report.md": "82b8fa92f32511d48cf4ae778d4fedb65d0b82c1fc49d6c023d3d3aa430d17d2",
+    "runs/main/dev_predictions.csv": "924e624fa7ec4527876b2477a0b58c48e571434dee659661f03152c02e1721fb",
+    "runs/main/metrics.csv": "2bd09bf4b7b7fedb32b42a1982f38540467a5ef97f3aa1266517db1c5cbc26b8",
+    "runs/main/final_checkpoint.json": "0beebc44d2b4a9724e01c9a3d3f3ee96cc77a637ffb25a3491f6c6574844719b",
+    "runs/main/freeze_resources.json": "832bf437858fbaef5d4ce0f62f6643dc61e4c0a8f934e922333a491a16043e36",
+    "runs/main/comparison.json": "ac0ce542b6392d4258fc5a6f4ed55ed214d56f777aa5459c030965d7c72aad96",
+    "runs/main/annotation_sample.csv": "f31b0ab5f25f54c8dfd34fb7e74c276239ba073197ec3d02b327684d66967fe3",
+    "runs/main/calibration.svg": "ed2802fbdfa5f32896a83e7a1f00b727357b791a1efc3296366b3007dbabdacf",
+    "runs/main/pilot_resources.json": "4fff8599a3b9e594eb1f7c28b1015ffdac28eadc7b836bc0830a7b94393cb11f",
+    "runs/main/execution.md": "ec113255c2de411e03cc044295a8a86bb408b2a817c65df5c3e5a5a2bcedcc33",
+    "runs/main/complete.json": "1955cf0e6f531e08921b05284d67e6f25d310f104734e5a49b37afba6cb7c9df",
+    "runs/main/develop_resources.json": "e85a5e0351e3ae2dc672cd8b6e5da33e2c939181a3b5bf6ef98988460d6ab75f",
+    "runs/main/near_duplicates.json": "dfe079d25e66dfea7f82543414c8288e50985cc162f68277595da8ba0cf6f6fa",
+    "runs/main/encoder_decision.json": "a65fa48ac6c3da1c02021082686e1a480a978c5481966b211ed6ff7ec5aee018",
+    "runs/main/pilot.json": "eb6c1f46501c2cee1f1e636a57bd44a34589fed8b9713246d9fc5810c6f356e0",
+    "runs/main/encoder-pilot_resources.json": "ed45bcba98a17121d0e09ae6b8081ddecf473a4a940489cffa2d019e4358b4d9",
+    "runs/main/resources_start.json": "4ff55dc903b6e62244eb0a784b0ba51d1cf1fad3d66332ceebb91044f3a0fd0c",
+    "runs/main/status_coverage.json": "7a9c56767b321ed940bad681d8a99ee0faaa62849a1e11fb0b73ba3c49b96102",
+    "runs/main/freeze.json": "e59a242c9a22892a4a4fbf542dc7e8144f3fd51c8298e2ae5cd12f28d9f4c492",
+    "runs/improvements/person2/annotation.csv": "20fae12d5ea1afec045a6556f3afc74eedc7336c55b0278e2c1033fc7109bd5d",
+    "runs/improvements/texts/79_4373494.txt": "258b68c71d24170489bbe14b0466a25876d36d4596113fe0ffe5b9f2787084af",
+    "runs/improvements/texts/79_4095974.txt": "73e6fe61e0cde838cb3cbe18d9e6339b5d3a96f3c8f75376fc4ef7b4338d41a1",
+    "runs/improvements/texts/16_4312022.txt": "190703708d08eba14f5c0395f203bbc10a7e93ae023a17e62e724706911707d1",
+    "runs/improvements/texts/27_4373644.txt": "6e950257c5410a6747346a65014b0e6e9a1eb224dcb5fcae90407cd75f3666fe",
+    "runs/improvements/texts/16_4222797.txt": "946e4f49996b9ba4fb8bf3990601e9431dfd4cb5a0c9a2fcbd11c308bcf06990",
+    "runs/improvements/texts/27_4373783.txt": "fd823c9c00995025ab69a4e6c7989bc1062907020ec8a751c5a7c2676b27ae6f",
+    "runs/improvements/texts/27_4445043.txt": "38262cf1bde53360d6ada282d4091e0ecee3fa8edd2ebfc1eef542ff17a6ba7c",
+    "runs/improvements/texts/27_4373426.txt": "f20ae2809aa55c423814c8995219137acf537cc970659619cc4074ce1a601668",
+    "runs/improvements/texts/27_4373817.txt": "b8806305575cacf5e76ee8f85a4bcc77ff07b446fd60bfd794ee74bf98c5294c",
+    "runs/improvements/texts/16_4096066.txt": "ad82750c4a378fd09a2fa6e55246d6356ccf7aeb650e58e7c1764e5eb5121964",
+    "runs/improvements/texts/16_3839276.txt": "c113cc9d5585f0215700eb9579b9d370093998397a84f269375509a4b3bf24fb",
+    "runs/improvements/texts/79_4373627.txt": "7bc0ceaae4373b540a72153fbe7ebb2d29b4a79bded5874ea798b122b73affaa",
+    "runs/improvements/texts/27_4373628.txt": "53b6924ec052c8b4fd4039b5379aee89056c3feb0cb19cf85f7a65c9c8f93987",
+    "runs/improvements/texts/79_4570630.txt": "e6c9f38db6e8c18d6c4db15c58254ae4ce0912801d7b69ecaa72bddc66c17603",
+    "runs/improvements/texts/16_4096084.txt": "9251860715e5ef6d59a57da57311711c85c16cadc8138e1f1c446c7026f86633",
+    "runs/improvements/texts/79_4373834.txt": "74d537fc4a679fef30c7ba63b97428cd6d95e0511acf789b0f3ff7acd2809ffb",
+    "runs/improvements/texts/27_4445104.txt": "89e0fd89d306a3b6199566ecc53e99260c255bf885e6f8556ffa594a9c993a6c",
+    "runs/improvements/texts/27_4373463.txt": "fbaf500548b867a8d7ff3d20159b3db5e3ff925a1b5265c32d567fa8a07a40c9",
+    "runs/improvements/texts/16_4096183.txt": "e989191cbc96409cce28471a7a303365cb03c685bacc4a8de539542815991c57",
+    "runs/improvements/texts/79_4373529.txt": "6e47e78d37da4b27c75b1c3f774cc7377c1dad97c8ff22bedd574c6f3ef0bb01",
+    "runs/improvements/texts/16_4096219.txt": "d872c79cc4416012aea68e298a11c98281985c596cca08450ed448ad0f38f08d",
+    "runs/improvements/texts/79_4096109.txt": "fb294cd499ebd868df6b858a34e2548b9c27be057134a3a8e29eec519e2cf4f9",
+    "runs/improvements/texts/79_4096268.txt": "19d873ccef62c88627abf2093b306604159b9e527e5f9aa5f132e0c721b14dcd",
+    "runs/improvements/texts/16_3839547.txt": "e3e88d9d53977b4971bf911dcb66cbe5db4bd49b922d6558c32a0f8b9e3f2b23",
+    "runs/improvements/person1/annotation.csv": "20fae12d5ea1afec045a6556f3afc74eedc7336c55b0278e2c1033fc7109bd5d",
+    "runs/context_model/development/report.md": "65c3c426f84cfaabd5e25090de1155774a689f48c63711e9da260ec2cd42fe32",
+    "runs/context_model/development/diagnostics.json": "3a6eae3ea4e74992638e93829d214bb056c87aad9389352c4aa8ccda377d2b6c",
+    "runs/context_model/development/diagnostics_v2.json": "8b56a6b2cf0ee693667a24cef97e79f163e2715659b630727c7ebabed5aa7ef6",
+    "runs/context_model/development/status_diagnostics.json": "73cf68bc30f176542d097337fd2e3cf6e70de1785edb191c576ae0a426c72263",
+    "runs/context_model/development/status_diagnostics_fewshot.json": "d798ce6927a0b58897d7c4dbf3d61dc2f0996213fa7068e367a8abaacd35924c",
+    "runs/context_model/development/status_control_final.json": "046a3dbd6228e0510dadba6e455815e119c10720820cf577583a15c115b058df",
+    "runs/context_model/pilot/audit.json": "fe626e871af7cd629b778e38373313c0dcc534d69ee4e731fb407653fe780ee0",
+    "runs/context_model/pilot/pilot_manifest.json": "eab7b688421aacfcaf206022e467fd81d4092d38fcbe5251fbf1553ec378a7c9",
+    "runs/context_model/pilot/report.md": "3a8898ece39815b8d19be3f7352c26cf83ce4f0431b876f7488ebe153810ea40",
+    "runs/context_model/pilot/pilot_v2.jsonl": "696e0c9bdb77a63fe29d44b722587b6423fc818388299699122c92e138857de7",
+    "runs/context_model/pilot/pilot.jsonl": "1d19e56530bf71cd5b8d4cb325bc2abe03e16d94584a051d68d5f0a18741a7f2",
+    "runs/context_model/development/mlx-01/audit.json": "75f01da76f3bcf42b2ff8eccf1783366d340a4cdb5d99d859cb8bd09568942c2",
+    "runs/context_model/development/mlx-01/manifest.json": "4dac99bab5bd9017dca03b48a513b4cd4a3d053f6e0d400a1d1617ba41591ced",
+    "runs/context_model/development/mlx-01/attempts.jsonl": "cfd25c928d1c93d44766f287e5197a22c44ee2f5e6a923b71a4687aaabc6554a",
+    "runs/context_model/development/status-01/audit.json": "67143e6a0c3352205285e3ddd5afd49ae1fa5ff91a94b562be52d656388e521d",
+    "runs/context_model/development/status-01/manifest.json": "d965806c7d19fa53588adf94ecde6485e2a1fd6fc9b5afdb2e502f97de0429f9",
+    "runs/context_model/development/status-01/attempts.jsonl": "6ce5306c92bb07c712ea56247cb902a92b9537a792ff46813923e194210a51d2",
+    "runs/context_model/development/cpu-01/manifest.json": "7c9caf0ad28b2c913037520c3118fd3eaf3ad1bf7897277c7d7b6bde589bcdf6",
+    "runs/context_model/development/cpu-01/attempts.jsonl": "f5fb8525c761418dc7fb716079b4e6d70838c950523a83e0b9174d1f90910312",
+    "runs/context_model/development/mlx-02/audit.json": "e498474731ee458515d535db7e2f1af71c0d6a270b0ad51889b2afac2ffeb378",
+    "runs/context_model/development/mlx-02/manifest.json": "f1dc62ad7e212a87059c9671bb0860f31a95bd613ba0d25faa4e4cb2a26ccda6",
+    "runs/context_model/development/mlx-02/attempts.jsonl": "4e84afd017069037dd9c4e6f18a523bf92705992cbb2b6a57eaba9108bc7886b",
+    "runs/context_model/development/status-03/audit.json": "b711b391bbb17fa0935f9456ff7dc390fdc4f8f2da2afde99fde1a0992102b8d",
+    "runs/context_model/development/status-03/manifest.json": "f56a454c8192679c6a1273e7f6f9e306636ae33498b70a35db74976bb51e619e",
+    "runs/context_model/development/status-03/attempts.jsonl": "52e8370d453c6a680aaa577551ed9a9e87105e344f639ad12d320c9e2a33f9ec",
+    "runs/context_model/development/mlx-03/audit.json": "1c8d07ab46de8d32486c00ba8fa8c4344b8ca16010a3b77c1f84ef49a837b807",
+    "runs/context_model/development/mlx-03/manifest.json": "6c501bb9d208ed61700cb6991cbedbbef935f613af90dad4848c76116df9d417",
+    "runs/context_model/development/mlx-03/attempts.jsonl": "5e0de837e9a0afd071e9a0d6eb0a8fa2b7040ebe878fd30d0f8620e57f1fe640",
+    "runs/context_model/development/status-02/audit.json": "e51bd7aabeff2b8b1c0901ecc6d0dd66079c2d8c76d39d46853404d1e5e39d73",
+    "runs/context_model/development/status-02/manifest.json": "297becd032d790001dabe7b6b64a93ace1c2da2b50f4a379c700cb82e76cf334",
+    "runs/context_model/development/status-02/attempts.jsonl": "9d83d0b94411ac45d07d21e8e30872becffe79359dcb5feb680940e33029e3f3",
+    "data/raw/pk_startelf_datensatz.csv": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+    "docs/provenance/historical_sources.zip": "473550e3ca25761425652a28f51c119d56dd42d59e539a8a619a5e68aa2de9cb"
+  }
+}

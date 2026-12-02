@@ -1,0 +1,65 @@
+{
+  "backend": "mlx",
+  "system": "Extrahiere ausschließlich ausdrücklich genannte Einsatzhinweise für Fußballspieler.\nAntworte nur mit einer JSON-Liste. Jeder Eintrag enthält player_id, status, speaker,\nnext_game, evidence. Status: out, doubtful, return, start_promise.\nSprecher: trainer, reporter, unknown. next_game: yes, no, unknown.\nVerwende ausschließlich IDs aus der Kandidatenliste. evidence ist ein kurzes,\nwörtliches, zusammenhängendes Zitat aus Text, möglichst unter 180 Zeichen.\nFragen bestätigen keinen Ausfall. Trainingsrückkehr verspricht keinen Start.\nBei unsicherem Sprecher oder Zeitbezug verwende unknown. Bei keiner eindeutigen\nAussage antworte []. Gib kein Markdown und keine erfundenen Aussagen aus.\nErfasse auch mehrwöchige Ausfälle und Ausfälle, die durch Pronomen fortgeführt werden.\nEin Ausfall muss nicht ausdrücklich die Wörter nächstes Spiel enthalten.\nSynthetisches Beispiel mit frei erfundener Person:\nKandidaten: {\"900001\":\"Max Beispiel\"}\nText: Max Beispiel wird uns mehrere Wochen nicht zur Verfügung stehen.\nAntwort: [{\"player_id\":\"900001\",\"status\":\"out\",\"speaker\":\"unknown\",\"next_game\":\"yes\",\"evidence\":\"Max Beispiel wird uns mehrere Wochen nicht zur Verfügung stehen.\"}]\nPrüfe nun den folgenden tatsächlichen Text ebenso sorgfältig. Wörtliche Belege\nmüssen exakt übernommen werden, einschließlich fehlerhafter Transkription.",
+  "max_tokens": 1024,
+  "max_attempts": 2,
+  "threads": 2,
+  "temperature": 0,
+  "data_sha256": "e861d69de86d44956722cf6a7e9b6aba0fd629150448e8080885704b5eeb0158",
+  "code_sha256": "da248b05dc52efc6139dc7d367ed775e4c68d06d1b468245e8959c5d5c79863e",
+  "models": {
+    "model.safetensors": "f212cf6fb9923281a09c135e05d43a052ee5ef7121f5b1dc0b0fb2de80f97cfd"
+  },
+  "tokenizer_sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+  "revision": "4f83f8f146fdf28b512a06562b671d7af4fab457",
+  "packages": {
+    "transformers": "5.24.1",
+    "torch": "2.15.0",
+    "mlx-lm": "0.32.2",
+    "mlx": "0.32.5"
+  },
+  "windows": [
+    {
+      "key": "16/3839276",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800
+    },
+    {
+      "key": "16/3839276",
+      "kind": "known_case",
+      "window_start": 0,
+      "window_length": 1290
+    },
+    {
+      "key": "16/4096084",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800
+    },
+    {
+      "key": "16/4096084",
+      "kind": "known_case",
+      "window_start": 471,
+      "window_length": 1500
+    },
+    {
+      "key": "27/4373628",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800
+    },
+    {
+      "key": "79/4095974",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800
+    },
+    {
+      "key": "79/4373494",
+      "kind": "opening",
+      "window_start": 0,
+      "window_length": 2800
+    }
+  ]
+}

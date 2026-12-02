@@ -1,0 +1,9 @@
+{
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "pk_count": 5,
+  "documents": 72,
+  "seconds": 0.32757666701218113,
+  "peak_rss": 916226048,
+  "device": "cpu",
+  "batch_size": 4
+}

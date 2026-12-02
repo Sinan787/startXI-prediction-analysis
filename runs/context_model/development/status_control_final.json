@@ -1,0 +1,30 @@
+[
+  {
+    "expected": "out",
+    "name": "Meunier",
+    "prompt": "Classify only the stated availability of Meunier. Return one label.\nExamples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none.\n\"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful.\n\"X ist wieder im Training\" -> return.\n\"X wird von Beginn an spielen\" -> start_promise.\nApply negation carefully. Classify the named player only.\nA confirmed absence for several weeks is out even when the diagnosis or exact\nduration is uncertain. Uncertain injury duration does not make the absence doubtful.\nPassage: Thomas Meunier, der sich im Trainingslager verletzt hat. der wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können.\nLabel:",
+    "raw": "out",
+    "text": "Thomas Meunier, der sich im Trainingslager verletzt hat. der wird uns auch in den nächsten Wochen nicht zur Verfügung stehen können."
+  },
+  {
+    "expected": "out",
+    "name": "Ryerson",
+    "prompt": "Classify only the stated availability of Ryerson. Return one label.\nExamples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none.\n\"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful.\n\"X ist wieder im Training\" -> return.\n\"X wird von Beginn an spielen\" -> start_promise.\nApply negation carefully. Classify the named player only.\nA confirmed absence for several weeks is out even when the diagnosis or exact\nduration is uncertain. Uncertain injury duration does not make the absence doubtful.\nPassage: Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen er hat sich leider am Innenband verletzt am Knie\nLabel:",
+    "raw": "out",
+    "text": "Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen er hat sich leider am Innenband verletzt am Knie"
+  },
+  {
+    "expected": "none",
+    "name": "Müller",
+    "prompt": "Classify only the stated availability of Müller. Return one label.\nExamples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none.\n\"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful.\n\"X ist wieder im Training\" -> return.\n\"X wird von Beginn an spielen\" -> start_promise.\nApply negation carefully. Classify the named player only.\nA confirmed absence for several weeks is out even when the diagnosis or exact\nduration is uncertain. Uncertain injury duration does not make the absence doubtful.\nPassage: Müller wird nicht fehlen.\nLabel:",
+    "raw": "none",
+    "text": "Müller wird nicht fehlen."
+  },
+  {
+    "expected": "doubtful",
+    "name": "Müller",
+    "prompt": "Classify only the stated availability of Müller. Return one label.\nExamples: \"X wird fehlen\" -> out. \"X wird nicht fehlen\" -> none.\n\"Wird X fehlen? Das wissen wir noch nicht\" -> doubtful.\n\"X ist wieder im Training\" -> return.\n\"X wird von Beginn an spielen\" -> start_promise.\nApply negation carefully. Classify the named player only.\nA confirmed absence for several weeks is out even when the diagnosis or exact\nduration is uncertain. Uncertain injury duration does not make the absence doubtful.\nPassage: Müller wird fehlen? Das wissen wir noch nicht.\nLabel:",
+    "raw": "doubtful",
+    "text": "Müller wird fehlen? Das wissen wir noch nicht."
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "development": {
+    "games": 161,
+    "pool_missing": 72,
+    "baseline_wrong": 446,
+    "baseline_missed_pool": 374,
+    "mentions": 554,
+    "mentions_of_starters": 299,
+    "mentions_of_wrong_baseline": 108,
+    "mentions_of_missed_starters": 70,
+    "b_wrong_mentioned_games": 74,
+    "b_missed_mentioned_games": 54,
+    "status_out": 5,
+    "out_in_baseline": 3,
+    "out_in_real_XI": 0,
+    "changed_XI": 23,
+    "d_gain": 2
+  },
+  "by_club": {
+    "Borussia Dortmund": {
+      "games": 36,
+      "pool_missing": 19,
+      "baseline_wrong": 123,
+      "baseline_missed_pool": 104,
+      "mentions": 154,
+      "mentions_of_starters": 69,
+      "mentions_of_wrong_baseline": 33,
+      "mentions_of_missed_starters": 19,
+      "b_wrong_mentioned_games": 18,
+      "b_missed_mentioned_games": 14,
+      "status_out": 3,
+      "out_in_baseline": 1,
+      "out_in_real_XI": 0,
+      "changed_XI": 5,
+      "d_gain": -1
+    },
+    "VfB Stuttgart": {
+      "games": 77,
+      "pool_missing": 32,
+      "baseline_wrong": 183,
+      "baseline_missed_pool": 151,
+      "mentions": 322,
+      "mentions_of_starters": 188,
+      "mentions_of_wrong_baseline": 63,
+      "mentions_of_missed_starters": 43,
+      "b_wrong_mentioned_games": 46,
+      "b_missed_mentioned_games": 33,
+      "status_out": 2,
+      "out_in_baseline": 2,
+      "out_in_real_XI": 0,
+      "changed_XI": 14,
+      "d_gain": 3
+    },
+    "FC Bayern München": {
+      "games": 48,
+      "pool_missing": 21,
+      "baseline_wrong": 140,
+      "baseline_missed_pool": 119,
+      "mentions": 78,
+      "mentions_of_starters": 42,
+      "mentions_of_wrong_baseline": 12,
+      "mentions_of_missed_starters": 8,
+      "b_wrong_mentioned_games": 10,
+      "b_missed_mentioned_games": 7,
+      "status_out": 0,
+      "out_in_baseline": 0,
+      "out_in_real_XI": 0,
+      "changed_XI": 4,
+      "d_gain": 0
+    }
+  },
+  "out_details": [
+    {
+      "key": "16/4096084",
+      "club": "Borussia Dortmund",
+      "player": "467720",
+      "b_rank": 13,
+      "actually_started": false,
+      "text": "Youssoufa Moukoko er hat einen muskelfaseris im Oberschenkel und wird in diesem Jahr nicht mehr zum Einsatz kommen"
+    },
+    {
+      "key": "16/4096084",
+      "club": "Borussia Dortmund",
+      "player": "370789",
+      "b_rank": 4,
+      "actually_started": false,
+      "text": "Julian Ryerson wird uns mehrere Wochen nicht zur Verfügung stehen"
+    },
+    {
+      "key": "16/4096157",
+      "club": "Borussia Dortmund",
+      "player": "406640",
+      "b_rank": 21,
+      "actually_started": false,
+      "text": "Felix Nmecha der wird uns der wird uns weiterhin nicht zur Verfügung stehen"
+    },
+    {
+      "key": "79/4373474",
+      "club": "VfB Stuttgart",
+      "player": "339314",
+      "b_rank": 10,
+      "actually_started": false,
+      "text": "Deniz Undav hat sich einen Faserriss im Oberschenkel geholt, im gestrigen Training und wird vorher auch nicht zur Verfügung stehen"
+    },
+    {
+      "key": "79/4373582",
+      "club": "VfB Stuttgart",
+      "player": "282660",
+      "b_rank": 3,
+      "actually_started": false,
+      "text": "Mittelstädt wird ausfallen. Das hat muskuläre Probleme. Wird nicht zur Verfügung stehen"
+    }
+  ]
+}
