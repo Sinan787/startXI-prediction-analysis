@@ -31,6 +31,12 @@ htmlcov/
 /runs/improvements/model/
 /.cache/
 
+# Local inputs and regenerated datasets
+/data/raw/press_conferences/
+/data/raw/transfermarkt/
+/data/derived/
+/Abgabe/
+
 # Runtime files and interrupted writes
 *.log
 *.pid
@@ -50,10 +56,10 @@ htmlcov/
 *.[tT][xX][tT]
 *.[tT][eE][xX]
 *.[pP][dD][fF]
+!/requirements*.txt
 
-# Local report workspace and publication PDFs
+# Local report workspace and final PDF
 /Report/*
-!/Report/main.pdf
 !/Report/Project_Christian_Sinan.pdf
 
 # Personal editor and agent settings

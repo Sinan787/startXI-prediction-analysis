@@ -2,7 +2,7 @@
 
 This project tests whether pre-match press conferences improve starting-XI predictions beyond previous lineups. No tested method demonstrated the target gain of **0.5 additional correct starters per team appearance**.
 
-Start with the [study report](docs/STUDY_REPORT.md). It explains the methods, results by club, extraction failures and limitations.
+Start with the [course paper](Report/Project_Christian_Sinan.pdf). The [study report](docs/STUDY_REPORT.md) documents the original experiments, and the [validation](docs/Validation.md) evaluates availability extraction against the checked transcripts.
 
 | Location | Contents |
 |---|---|
@@ -25,5 +25,6 @@ make test
 
 See [REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) for model dependencies, revisions and commands. The virtual environment and model weights must be installed separately; saved results can be read without running the models.
 
+The [dataset preparation instructions](docs/REPRODUCIBILITY.md#dataset-creation-and-stuttgart-baseline) cover the PK merge script and the notebook for the separate Stuttgart baseline.
 
 The German transcripts and experiment prompts are used in their original wording.

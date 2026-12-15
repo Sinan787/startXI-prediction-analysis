@@ -12,6 +12,34 @@ make test
 
 The encoder environment is recorded in `runs/improvements/requirements.txt`; context-model package versions are listed in the run manifests. A fresh installation of these pinned environments has not been verified.
 
+## Dataset creation and Stuttgart baseline
+
+Install the supplementary dependencies in the project's Python 3.11 environment using `.venv/bin/python -m pip install -r requirements-dataset.txt`. XGBoost on macOS requires the OpenMP runtime (`brew install libomp`).
+
+| Local directory | Files |
+|---|---|
+| `data/raw/press_conferences/` | The three original exports `vfb_pk_datensatz.csv` (semicolon-delimited), `dataset_bayer_munich.csv` and `dataset_dortmund.csv` (comma-delimited) |
+| `data/raw/transfermarkt/` | The extracted [Kaggle `player-scores` version 679](https://www.kaggle.com/datasets/davidcariboo/player-scores/versions/679). The merge script needs `games.csv` and `game_lineups.csv`. The notebook also reads `clubs.csv`, `appearances.csv`, `players.csv`, `game_events.csv` and `player_valuations.csv`. |
+| `data/derived/` | Generated `pk_startelf_datensatz.csv`, `squad.csv` and `starting_eleven.csv` |
+
+The original transcript exports are local inputs. The merged CSV is included at `data/raw/pk_startelf_datensatz.csv` and used by the main experiments. From the repository root, run:
+
+```sh
+.venv/bin/python src/merge_pk_startelf.py
+cmp data/raw/pk_startelf_datensatz.csv data/derived/pk_startelf_datensatz.csv
+```
+
+The script resolves its default paths relative to the repository. Use `--pk-dir`, `--transfermarkt-dir` or `--output` to set other locations. The `cmp` check succeeded with the original exports and version 679. The reproduced data contain 245 conferences, of which 244 have eleven distinct starting players across 239 matches. The Bayern record for the 23 May 2026 cup final has no match ID or lineup in this export.
+
+Open [`src/Dataset.ipynb`](../src/Dataset.ipynb) with the `.venv` kernel and run it from top to bottom. Start the kernel in the repository or one of its subdirectories. The first run downloads version 679 if the local Transfermarkt directory is absent. To run it headlessly and save the executed notebook to the ignored `data/derived/` directory, use:
+
+```sh
+.venv/bin/jupyter nbconvert --to notebook --execute src/Dataset.ipynb \
+  --output-dir=data/derived --output=Dataset.executed.ipynb
+```
+
+The notebook evaluates the separate Stuttgart baseline within recorded matchday squads. The earlier notebook used the input row order for tied scores, and that order incorporated the observed starter label. The corrected ranking uses player ID to break score ties. On 52 test matches, ten-match start share now scores 8.327 correct starters and the previous-starters rule scores 7.385. Logistic regression and XGBoost match the previously reported test means and log losses to the displayed precision. These results condition on recorded squads and retrospective fixture information. The time at which those inputs became available for a live prediction is unverified.
+
 ## Commands
 
 | Command | Purpose |
@@ -53,7 +81,7 @@ The sentence encoder is `sentence-transformers/paraphrase-multilingual-MiniLM-L1
 
 The seven regression tests cover output validation, log recovery, prompt formatting and selected availability cases. Passing them does not establish extraction accuracy on the corpus. Report generation and replay of the completed baseline predictions were also checked on a temporary copy. Generative model inference was not rerun during these checks.
 
-The [file manifest](provenance/submission_manifest.json) records checksums and verification results. Original data, numerical results and raw model responses retain their recorded values. German transcripts, fixed prompts and language-specific patterns remain in their original wording.
+The [file manifest](provenance/submission_manifest.json) records checksums and verification results for the initial study snapshot in commit `4193efa`. Original data, numerical results and raw model responses retain their recorded values. German transcripts, fixed prompts and language-specific patterns remain in their original wording.
 
 [Archived source snapshots](provenance/historical_sources.zip) correspond to the available experimental source versions. Freeze hashes refer to those versions; the active implementation may have a different hash. A completed baseline run can be replayed, but changed code cannot extend an incomplete historical run. Some early prompt variants lack a complete matching source snapshot, which limits exact reproduction.
 

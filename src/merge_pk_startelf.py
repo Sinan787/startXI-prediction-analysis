@@ -1,16 +1,18 @@
 """Führt die drei PK-Datensätze (VfB, Bayern, Dortmund) zusammen und hängt
 an jede PK die Startelf des folgenden Spiels aus data/game_lineups.csv.
 
-Ergebnis: pk_startelf_datensatz.csv, eine Zeile pro PK.
-Aufruf:   .venv/bin/python merge_pk_startelf.py
+Ergebnis: data/derived/pk_startelf_datensatz.csv, eine Zeile pro PK.
+Aufruf:   .venv/bin/python src/merge_pk_startelf.py --help
 """
+import argparse
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
 import pandas as pd
 
-ROOT = Path(__file__).parent
-DATA = ROOT / "data"
-OUT = ROOT / "pk_startelf_datensatz.csv"
+DATA = Path(__file__).resolve().parents[1] / "data"
+VFB_PK_FILE = "vfb_pk_datensatz.csv"
+OTHER_PK_FILES = ("dataset_bayer_munich.csv", "dataset_dortmund.csv")
 
 CLUB_IDS = {"VfB Stuttgart": 79, "FC Bayern München": 27, "Borussia Dortmund": 16}
 
@@ -34,8 +36,8 @@ POS_ORDER = [
 POS_RANK = {p: i for i, p in enumerate(POS_ORDER)}
 
 
-def load_pks() -> pd.DataFrame:
-    vfb = pd.read_csv(ROOT / "vfb_pk_datensatz.csv", sep=";", encoding="utf-8-sig")
+def load_pks(pk_dir: Path) -> pd.DataFrame:
+    vfb = pd.read_csv(pk_dir / VFB_PK_FILE, sep=";", encoding="utf-8-sig")
     vfb = pd.DataFrame({
         "verein": "VfB Stuttgart",
         "pk_datum": vfb["Datum der PK"],
@@ -45,8 +47,8 @@ def load_pks() -> pd.DataFrame:
     })
 
     others = []
-    for f in ["dataset_bayer_munich.csv", "dataset_dortmund.csv"]:
-        d = pd.read_csv(ROOT / f, encoding="utf-8-sig")
+    for filename in OTHER_PK_FILES:
+        d = pd.read_csv(pk_dir / filename, encoding="utf-8-sig")
         d = d.rename(columns={"pk_upload_datum": "pk_datum", "wettbewerb": "wettbewerb_pk"})
         others.append(d[["verein", "trainer", "pk_datum", "spieldatum", "spiel",
                          "wettbewerb_pk", "video_id", "quelle", "text"]])
@@ -58,8 +60,8 @@ def load_pks() -> pd.DataFrame:
     return pks
 
 
-def load_games() -> pd.DataFrame:
-    g = pd.read_csv(DATA / "games.csv", parse_dates=["date"])
+def load_games(transfermarkt_dir: Path) -> pd.DataFrame:
+    g = pd.read_csv(transfermarkt_dir / "games.csv", parse_dates=["date"])
     rows = []
     for side, other in [("home", "away"), ("away", "home")]:
         x = g[g[f"{side}_club_id"].isin(CLUB_IDS.values())]
@@ -78,8 +80,8 @@ def load_games() -> pd.DataFrame:
     return pd.concat(rows, ignore_index=True)
 
 
-def load_startelf() -> pd.DataFrame:
-    l = pd.read_csv(DATA / "game_lineups.csv", dtype={"number": str})
+def load_startelf(transfermarkt_dir: Path) -> pd.DataFrame:
+    l = pd.read_csv(transfermarkt_dir / "game_lineups.csv", dtype={"number": str})
     l = l[l["club_id"].isin(CLUB_IDS.values()) & (l["type"] == "starting_lineup")].copy()
     l["rank"] = l["position"].map(POS_RANK)
     missing = l.loc[l["rank"].isna(), "position"].unique()
@@ -101,9 +103,26 @@ def load_startelf() -> pd.DataFrame:
 
 
 def main() -> None:
-    pks = load_pks()
-    games = load_games()
-    xi = load_startelf()
+    parser = argparse.ArgumentParser(description="PK-Transkripte mit den Startelfdaten verknüpfen.")
+    parser.add_argument("--pk-dir", type=Path, default=DATA / "raw" / "press_conferences",
+                        help="Ordner mit den drei PK-Exporten (Standard: %(default)s)")
+    parser.add_argument("--transfermarkt-dir", type=Path, default=DATA / "raw" / "transfermarkt",
+                        help="Ordner mit games.csv und game_lineups.csv (Standard: %(default)s)")
+    parser.add_argument("--output", type=Path, default=DATA / "derived" / "pk_startelf_datensatz.csv",
+                        help="Pfad für die erzeugte CSV (Standard: %(default)s)")
+    args = parser.parse_args()
+    pk_dir = args.pk_dir.expanduser()
+    transfermarkt_dir = args.transfermarkt_dir.expanduser()
+    output = args.output.expanduser()
+    required = [pk_dir / name for name in (VFB_PK_FILE, *OTHER_PK_FILES)]
+    required += [transfermarkt_dir / name for name in ("games.csv", "game_lineups.csv")]
+    missing = [str(path) for path in required if not path.is_file()]
+    if missing:
+        parser.error("Fehlende Eingabedateien:\n  " + "\n  ".join(missing))
+
+    pks = load_pks(pk_dir)
+    games = load_games(transfermarkt_dir)
+    xi = load_startelf(transfermarkt_dir)
 
     df = pks.merge(games, on=["club_id", "spieldatum"], how="left", validate="one_to_one")
     df = df.merge(xi, on=["game_id", "club_id"], how="left", validate="many_to_one")
@@ -124,9 +143,16 @@ def main() -> None:
     df = df[cols].sort_values(["verein", "spieldatum"]).reset_index(drop=True)
     df["pk_datum"] = df["pk_datum"].dt.date
     df["spieldatum"] = df["spieldatum"].dt.date
-    df.to_csv(OUT, index=False, encoding="utf-8-sig")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with NamedTemporaryFile(dir=output.parent, suffix=".tmp", delete=False) as handle:
+        temporary = Path(handle.name)
+    try:
+        df.to_csv(temporary, index=False, encoding="utf-8-sig")
+        temporary.replace(output)
+    finally:
+        temporary.unlink(missing_ok=True)
 
-    print(f"{len(df)} PKs -> {OUT.name}")
+    print(f"{len(df)} PKs -> {output}")
     print(df.groupby(["verein", "trainer"]).agg(
         pks=("text", "size"),
         mit_spiel=("game_id", "count"),
